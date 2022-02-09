@@ -174,6 +174,12 @@ agatta consensus rslt_dowding.tre --prefix=consensus_dowding
 
 A reduced cladistic consensus can also be performed using the `--consensus=rcc` flag (Wilkinson 1994).
 
+## Conclusion
+
+All commands used herein have been conceived as modules. All of them are parts of the Agatta software, and can be synthetised into this workflow.
+
+<img src="https://i.imgur.com/6Cr1Rx1.png" alt="agatta_main" width="550"/>
+
 ## References
 
 * Dowding, E. M., Ebach, M. C., & Madroviev, E. V. (2021). Validating marine Devonian biogeography: a study in bioregionalization. Palaeontology, 1-15. https://doi.org/10.1111/pala.12578
