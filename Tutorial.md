@@ -178,7 +178,9 @@ A reduced cladistic consensus can also be performed using the `--consensus=rcc` 
 
 All commands used herein have been conceived as modules. All of them are parts of the Agatta software, and can be synthetised into this workflow.
 
-<img src="https://i.imgur.com/6Cr1Rx1.png" alt="agatta_main" width="550"/>
+<p align="center">
+   <img src="https://i.imgur.com/6Cr1Rx1.png" alt="agatta_main" width="550"/>
+</p>
 
 ## References
 
