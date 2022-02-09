@@ -1,5 +1,3 @@
-# Tutorial
-
 Agatta is a three-item analysis python 3 program for estimating an optimal tree given a set of input rooted trees. Agatta can be used for all types of phylogenetic analysis: in morphology, with characters coded as hierarchies, in gene supertree analysis, or in total evidence with a mix of morphological characters and gene trees. The software can also be used for cladistic biogeography analysis where an areagram is obtained by congruence of phylogenies, and can be used whenever the goal is to congruence several rooted trees in order to obtain one or several optimal trees.
 
 [comment]: <> (More detailed documentation is available in **GitHub wiki**. Further information and benchmarks can be found in **paper**.)
