@@ -127,7 +127,7 @@ agatta chartest rslt_gill.tre rslt_gill.input.tre --prefix=chartest_gill
 The previous results are written in two files. However, reading them may appear difficult. The `--pdf` flag allows the visualisation of the character test results.
 
 ```
-agatta chartest rslt_gill.tre rslt_gill.input.tre --prefix=chartest_gill
+agatta chartest rslt_gill.tre rslt_gill.input.tre --prefix=chartest_gill --pdf
 ```
 Below is an example with character 1, state 1 (#1.1):
     
