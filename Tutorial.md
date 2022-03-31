@@ -12,7 +12,7 @@ Before starting this tutorial, please download all [datasets](https://github.com
 
 The tutorial requires the installation of the following programs:
 * PAUP* (part 'command-line binaries' for Linux et MacOS): https://paup.phylosolutions.com/get-paup/
-* Python 3.7 ou supérieur: https://www.python.org/downloads/
+* Python 3.7 or upper: https://www.python.org/downloads/
 
 ### Installation
 
