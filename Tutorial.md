@@ -21,7 +21,7 @@ Agatta currently has no GUI. You need to run it through command-line.
 Open a terminal. Once the terminal opens, go the location where you have downloaded the software (e.g. using `cd ~/astral-home/`), and do
 
 ```
-pip install Agatta-0.7.11-py3-none-any.whl
+pip install Agatta-0.7.12-py3-none-any.whl
 ```
 
 To check that installation has worked properly, do
