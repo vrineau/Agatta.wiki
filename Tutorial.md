@@ -18,10 +18,10 @@ The tutorial requires the installation of the following programs:
 
 Agatta currently has no GUI. You need to run it through command-line.
 
-Open a terminal. Once the terminal opens, go the location where you have downloaded the software, and then into the dist folder (e.g. using `cd ~/agatta-main/dist/`), and do
+Open a terminal. Once the terminal opens, do
 
 ```
-pip install Agatta-0.7.12-py3-none-any.whl
+pip install agatta
 ```
 
 To check that installation has worked properly, do
