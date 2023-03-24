@@ -24,7 +24,7 @@ Open a terminal. Once the terminal opens, do
 pip install agatta
 ```
 
-Python 3.7 or higher must be installed prior to Agatta (if pip is not recognized as a valid command, you may need to add Python to environment variables, an option is to rerun the Python installer, check the box `Add Python 3.6 to PATH` and check that you marked the box `pip` in the Optional Features section). To check that installation has worked properly, do
+Python 3.7 or higher must be installed prior to Agatta (if pip is not recognised as a valid command, you may need to add Python to environment variables; an option is to rerun the Python installer and check the box `Add Python 3.6 to PATH`). To check that installation has worked properly, do
 
 ```
 agatta --version
