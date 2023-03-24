@@ -21,7 +21,7 @@ Agatta currently has no GUI. You need to run it through command-line.
 Open a terminal. Once the terminal opens, do
 
 ```
-pip install agatta
+pip install Agatta
 ```
 
 Python 3.7 or higher must be installed prior to Agatta (if pip is not recognised as a valid command, you may need to add Python to environment variables; an option is to rerun the Python installer and check the box `Add Python 3.6 to PATH`). To check that installation has worked properly, do
