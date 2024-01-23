@@ -184,7 +184,7 @@ All commands used herein have been conceived as modules. All of them are parts o
 
 ## References
 
-* Dowding, E. M., Ebach, M. C., & Madroviev, E. V. (2021). Validating marine Devonian biogeography: a study in bioregionalization. Palaeontology, 1-15. https://doi.org/10.1111/pala.12578
+* Dowding, E. M., Ebach, M. C., & Mavrodiev, E. V. (2021). Validating marine Devonian biogeography: a study in bioregionalization. Palaeontology, 1-15. https://doi.org/10.1111/pala.12578
 * Gill, A. C., & Leis, J. M. (2019). Phylogenetic position of the fish genera Lobotes, Datnioides and Hapalogenys, with a reappraisal of acanthuriform composition and relationships based on adult and larval morphology. Zootaxa, 4680(1), 1-81. https://doi.org/10.11646/zootaxa.4680.1.1
 * Song, S., Liu, L., Edwards, S. V., & Wu, S. (2012). Resolving conflict in eutherian mammal phylogeny using phylogenomics and the multispecies coalescent model. Proceedings of the National Academy of Sciences, 109(37), 14942-14947. https://doi.org/10.1073/pnas.1211733109
 * Wilkinson, M. (1994). Common cladistic information and its consensus representation: reduced Adams and reduced cladistic consensus trees and profiles. Systematic Biology, 43(3), 343-368. https://doi.org/10.1093/sysbio/43.3.343
