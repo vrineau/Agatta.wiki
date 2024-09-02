@@ -8,7 +8,7 @@ For any questions, issues, or bug report, please use the [issues github page](ht
 
 Refer to readme in addition to this tutorial. 
 
-Before starting this tutorial, please download all [datasets](https://github.com/vrineau/Agatta/tree/main/data) and the  [wheel](https://github.com/vrineau/Agatta/blob/main/dist/Agatta-0.7.12-py3-none-any.whl) installation file.
+Before starting this tutorial, please download all [datasets](https://github.com/vrineau/Agatta/tree/main/data).
 
 The tutorial requires the installation of the following programs:
 * PAUP* (part 'command-line binaries' for Linux et MacOS): https://paup.phylosolutions.com/get-paup/
