@@ -2,4 +2,4 @@
 
 Agatta is a three-item analysis software for phylogenetics and biogeography.
 
-To get familiar with Agatta, please start with the [tutorial page](https://github.com/vrineau/Agatta/wiki/Tutorial).
+To get familiar with Agatta, please look at [the documentation](https://vrineau.github.io/AgattaDocs/intro.html).
